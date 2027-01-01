@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="47,)"
+license="All Rights Reserved, DragN0007"
+#issueTrackerURL="https://discord.gg/2WznNTtVac"
+[[mods]]
+modId="contester"
+version="${1.0}"
+displayName=""
+logoFile=".png"
+authors="DragN0007"
+description='''
+Contest and fight other players for OpenPAC claims.
+'''
+[[dependencies.contester]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+[[dependencies.contester]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "NONE"
+side = "BOTH"
+[[mixins]]
+config = "contester.mixins.json"
