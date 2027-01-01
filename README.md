@@ -1,20 +1,3 @@
-## Licensing & Copyrights
-
-You do not have permission to modify, port, take assets from, or otherwise redistribute this mod.
-
-**Code** licensing goes under **GNU**; which means you may use it under their standards (as seen in CODE_LICENSE.txt).
-Please credit the original (this) source code!
-
-**Asset** licensing goes under **All Rights Reserved**; 
-you may ***not*** use models, textures, animations, or any other assets in your standalone mod(s) or other projects.
-Altering and re-distribution/ sale of my assets are not permitted, under any circumstance.
-
-You also may ***not*** sell my assets or anything pertaining to, or within my mod(s), in your own shop for real
-currency. This includes the selling and buying of creatures, items, blocks, and anything in-between in 'server
-shops' or websites for real money.
-
-Texture Packs and dependent mod-addons are okay, and encouraged, provided they're free and for the public to use!
-
 ## Usage
 ### Contesting
 To contest a player for a chunk of land they've claimed, you must meet these requirements by default:
@@ -37,6 +20,23 @@ You can forfeit your chunk, without fighting, by doing different assorted action
 - Leaving the game within the 20-minute battle timer.
 - Dying (on purpose, or on accident...) during a battle.
 - Using the `/forfeit` command during a battle.
+
+## Licensing & Copyrights
+
+You do not have permission to modify, port, take assets from, or otherwise redistribute this mod.
+
+**Code** licensing goes under **GNU**; which means you may use it under their standards (as seen in CODE_LICENSE.txt).
+Please credit the original (this) source code!
+
+**Asset** licensing goes under **All Rights Reserved**;
+you may ***not*** use models, textures, animations, or any other assets in your standalone mod(s) or other projects.
+Altering and re-distribution/ sale of my assets are not permitted, under any circumstance.
+
+You also may ***not*** sell my assets or anything pertaining to, or within my mod(s), in your own shop for real
+currency. This includes the selling and buying of creatures, items, blocks, and anything in-between in 'server
+shops' or websites for real money.
+
+Texture Packs and dependent mod-addons are okay, and encouraged, provided they're free and for the public to use!
 
 ## Credits
 
