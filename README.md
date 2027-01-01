@@ -20,7 +20,7 @@ Texture Packs and dependent mod-addons are okay, and encouraged, provided they'r
 To contest a player for a chunk of land they've claimed, you must meet these requirements by default:
 - You must be within the chunk you're contesting for.
 - The claim must not be over 60 in-game days old.
-- The other player must be both online and within 512 blocks.
+- The other player must be both online and within 256 blocks.
 - Both you and the other player cannot be in an active contest battle or battle cooldown.
 - The chunk must be an outer chunk. (surrounded by 3 or less claimed chunks)
 
@@ -33,7 +33,7 @@ with no player death logged.
 After contesting, you cannot contest again for another 20 minutes, regardless of the winning player or a forfeit.
 
 ### Forfeiting
-You can forfeit your chunk, without fighting by doing different assorted actions.
+You can forfeit your chunk, without fighting, by doing different assorted actions.
 - Leaving the game within the 20-minute battle timer.
 - Dying (on purpose, or on accident...) during a battle.
 - Using the `/forfeit` command during a battle.
